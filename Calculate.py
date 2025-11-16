@@ -1,3 +1,8 @@
+def add(num1, num2):
+    return num1 + num2
+
+def divide(num1, num2):
+    return num1 / num2
 def get_number_input():
     value = float(input())
     return value
